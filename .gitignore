@@ -1,0 +1,18 @@
+# Java / Spring Boot
+target/
+*.class
+
+# React / Node
+node_modules/
+build/
+
+# Environment files
+.env
+
+# IDE files
+.vscode/
+.idea/
+
+# OS files
+.DS_Store
+Thumbs.db
