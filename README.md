@@ -2,6 +2,8 @@
 
 A local parking desk demo built with React, Spring Boot and MySQL. Create parking slots, record vehicle entry and exit, and review parking history.
 
+[Try the parking simulation](https://vamshi0011.github.io/#park) to see how the lowest free slot is assigned. The browser example uses eight slots and releases cars in arrival order. The full application below uses vehicle numbers and a MySQL database.
+
 ## How a parking session works
 
 1. Create the available slots in the dashboard.
